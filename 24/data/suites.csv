@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1569","testAddSystemUser","All Test Suite","Sun Feb 22 15:46:32 UTC 2026","broken","Sun Feb 22 15:46:34 UTC 2026","auto01.uitests2.AddSystemUserTest","Lazy Page Initialization Tests","auto01.uitests2.AddSystemUserTest","testAddSystemUser"
+"","30006","testEmployee_e2e","All Test Suite","Sun Feb 22 15:46:34 UTC 2026","broken","Sun Feb 22 15:47:04 UTC 2026","auto01.uitests2.AddMultiEmployeeTest","Lazy Page Initialization Tests","auto01.uitests2.AddMultiEmployeeTest","testEmployee_e2e"
+"","30002","testEmployee_e2e","All Test Suite","Sun Feb 22 15:47:04 UTC 2026","broken","Sun Feb 22 15:47:34 UTC 2026","auto01.uitests2.AddMultiEmployeeTest","Lazy Page Initialization Tests","auto01.uitests2.AddMultiEmployeeTest","testEmployee_e2e"
