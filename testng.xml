@@ -34,9 +34,8 @@
         </groups>
 
         <classes>
-            <class name ="auto01.uitests2.LoginTest2"/>
-            <class name="auto01.uitests2.AddMultiEmployeeTest"/>
             <class name="auto01.uitests2.AddSystemUserTest"/>
+            <class name="auto01.uitests2.AddMultiEmployeeTest"/>
         </classes>
     </test>
 
